@@ -1,0 +1,40 @@
+[
+  {
+    "id": 1,
+    "title": "Programação",
+    "completed": false
+  },
+  {
+    "id": 2,
+    "title": "Banco de dados",
+    "completed": false
+  },
+  {
+    "id": 3,
+    "title": "Java",
+    "completed": false
+  },
+  {
+    "id": 4,
+    "title": "A tarefa",
+    "completed": false
+  },
+  {
+    "id": 5,
+    "title": "Tarefa A",
+    "completed": true,
+    "username": "aluno"
+  },
+  {
+    "id": 6,
+    "title": "Tarefa B",
+    "completed": true,
+    "username": "aluno"
+  },
+  {
+    "id": 7,
+    "title": "Tarefa C",
+    "completed": true,
+    "username": "aluno"
+  }
+]

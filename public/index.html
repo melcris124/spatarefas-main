@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SPA ToDo - Tarefas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="loginPanel" class="container">
+        <h1>Login</h1>
+        <div class="input-group">
+            <input type="text" id="username" placeholder="Usuário">
+            <input type="password" id="password" placeholder="Senha">
+            <button id="btnLogin">Entrar</button>
+        </div>
+        <p id="loginMsg" style="color: red; display: none; margin-top: 10px;"></p>
+    </div>
+
+    <div id="appPanel" class="container" style="display: none;">
+        <div class="header-app">
+            <h2>Minhas Tarefas</h2>
+            <button id="btnLogout" class="btn-sair">Sair</button>
+        </div>
+
+        <div class="input-group">
+            <input type="text" id="newTask" placeholder="O que precisa ser feito?">
+            <button id="btnAdd">Adicionar</button>
+        </div>
+
+        <div class="filters">
+            <button class="btn-filter" onclick="setFiltro('todas')">Todas</button>
+            <button class="btn-filter" onclick="setFiltro('pendentes')">Pendentes</button>
+            <button class="btn-filter" onclick="setFiltro('concluidas')">Concluídas</button>
+        </div>
+
+        <ul id="taskList"></ul>
+    </div>
+
+    <script src="apps.js"></script>
+</body>
+</html>
